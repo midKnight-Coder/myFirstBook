@@ -1,0 +1,10 @@
+format: jb-book
+numbered: true
+
+root: index
+chapters:
+  - file: chapter1
+  - file: chapter2
+  - file: chapter3
+  - file: chapter4
+

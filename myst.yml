@@ -1,0 +1,14 @@
+version: 1
+
+project:
+  id: 4c81bca0-9282-46e2-8f1e-86bc3da1e597
+  title: My First Web Book
+
+
+
+site:
+  template: book-theme
+  options:
+    toc_depth: 3
+    admonition_icons: true
+    execute: true
